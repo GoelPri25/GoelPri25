@@ -16,7 +16,7 @@ ML engineer with **6 years of experience building ML applications in industry**,
 ### 🏆 Highlights
 
 - 🛰️ Fine-tuned the **300M-parameter NASA/IBM Prithvi** foundation model for wildfire burn-severity mapping: **F1 0.59 vs 0.26** for the baseline
-- 🩻 Knee MRI abnormality detection on Kaggle (two-person team): **0.948 macro ROC-AUC** on the public leaderboard with attention MIL and knowledge distillation
+- 🩻 RSNA Knee MRI Kaggle competition: **ranked 14th of 6,300+ teams in the model-efficiency track**; 0.948 macro ROC-AUC on the public leaderboard with attention MIL and knowledge distillation
 - 💊 Clinical NER on CADEC: showed a feature-engineered CRF beats BioBERT/PubMedBERT on precision (**0.655 vs 0.504**, significant at p < 0.01)
 - 🎬 Similar-user search over **65M Netflix ratings** with MinHash + LSH
 
@@ -27,7 +27,7 @@ ML engineer with **6 years of experience building ML applications in industry**,
 | Project | What it does | Stack |
 |---|---|---|
 | [**Burned Area Mapping**](https://github.com/GoelPri25/BurnedAreaMapping) | Fine-tunes the NASA/IBM **Prithvi** foundation model to segment wildfire burn intensity in HLS satellite imagery; compares UPerNet, DeepLabV3 and FCN decoders | PyTorch, TerraTorch |
-| [**RSNA Knee Abnormality Detection**](https://github.com/GoelPri25/RSNA-Knee-Abnormality-Detection) | End-to-end Kaggle pipeline for multi-series knee MRI: attention-based multiple-instance learning + knowledge distillation, with TensorRT inference | PyTorch, timm, TensorRT |
+| [**RSNA Knee Abnormality Detection**](https://github.com/GoelPri25/RSNA-Knee-Abnormality-Detection) | **14th of 6,300+ teams (efficiency track).** End-to-end pipeline for multi-series knee MRI: attention-based multiple-instance learning + knowledge distillation, with TensorRT inference | PyTorch, timm, TensorRT |
 | [**Clinical NLP: Adverse Drug Events**](https://github.com/GoelPri25/clinical-nlp-adverse-drug-event-extraction) | Feature-engineered CRF vs fine-tuned BioBERT/PubMedBERT for adverse-drug-event NER on CADEC, with class-imbalance and error analysis | Transformers, CRF |
 | [**Netflix Near-Duplicate Detection**](https://github.com/GoelPri25/netflix-near-duplicate-detection-lsh) | Finds similar users across **65M ratings** with MinHash signatures and banded LSH | Python, NumPy |
 | [**PaperCrush**](https://github.com/GoelPri25/papercrush) | Swipe-style research-paper discovery app with grounded paper profiles from OpenAlex | React Native, FastAPI |
@@ -36,7 +36,7 @@ ML engineer with **6 years of experience building ML applications in industry**,
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/GoelPri25/BurnedAreaMapping"><img src="https://raw.githubusercontent.com/GoelPri25/BurnedAreaMapping/main/docs/images/predictions_all_decoders.png" alt="Burn-severity predictions from each decoder"></a><br><sub><b>Burned Area Mapping</b>: burn-severity predictions per decoder</sub></td>
+    <td width="50%"><a href="https://github.com/GoelPri25/RSNA-Knee-Abnormality-Detection"><img src="https://raw.githubusercontent.com/GoelPri25/RSNA-Knee-Abnormality-Detection/main/docs/images/public_lb_progression.png" alt="RSNA Knee MRI public leaderboard progression"></a><br><sub><b>RSNA Knee MRI</b>: 14th of 6,300+ teams (efficiency track); public-leaderboard progression to 0.948 AUC</sub></td>
     <td width="50%"><a href="https://github.com/GoelPri25/zuzi-grit-barrier-map"><img src="https://raw.githubusercontent.com/GoelPri25/zuzi-grit-barrier-map/main/docs/tech-pipeline.png" alt="Zuzi technical pipeline"></a><br><sub><b>Zuzi</b>: from survivor report to accountability map</sub></td>
   </tr>
   <tr>
