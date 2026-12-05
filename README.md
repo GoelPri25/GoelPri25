@@ -1,6 +1,6 @@
 ## Hi, I'm Priyanjali 👋
 
-MSc student at **Leiden University** working on **deep learning for medical imaging, satellite imagery and NLP**. I like taking a model from raw, messy data to an evaluated result: data pipeline, training, ablations and error analysis.
+ML engineer with **6 years of experience building ML applications in industry**, followed by a **2-year MSc in AI at Leiden University** focused on **deep learning for medical imaging, satellite imagery and NLP**. I take models from raw, messy data all the way to production: data pipelines, training, ablations and error analysis.
 
 ---
 
